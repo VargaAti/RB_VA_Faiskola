@@ -266,3 +266,70 @@ body {
 body {
     animation: attunes 0.5s ease-in-out;
 }
+
+.lablec {
+    background-color: #2e5a27;
+    color: #faf8f2;
+    padding: 30px 0;
+}
+
+.lablec .kontener {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.lablec-belso {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+}
+
+.marka {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: inherit;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.marka img {
+    display: block;
+    width: 56px;
+    height: auto;
+}
+
+.marka small {
+    display: block;
+    margin-top: 3px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.lablec nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.lablec nav a {
+    color: inherit;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.lablec nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 680px) {
+    .lablec-belso {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
