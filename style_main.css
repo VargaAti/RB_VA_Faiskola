@@ -4,8 +4,9 @@
     --color-soft-green: #e9f5ee;
     --color-bg: #f4f7f4;
     --color-surface: #fff;
-    --color-accent: #9c6644;
-    --color-accent-hover: #7f4f24;
+    --color-accent: #2e5a27;
+    --color-accent-hover: #4a8c3f;
+    --cim: #1f5f73;
     --color-text: #2c3e2c;
     --color-text-muted: #52665a;
     --color-text-light: #faf8f2;
@@ -22,7 +23,7 @@ body {
     font-family: Arial, sans-serif;
     background: var(--color-bg);
     color: var(--color-text);
-    line-height: 1.65;
+    line-height: 1.5;
 }
 
 img {
@@ -36,27 +37,28 @@ a {
 }
 
 h1,
-h2,
-h3 {
-    line-height: 1.2;
-    color: var(--color-primary);
+h2 {
+    line-height: 1.3;
+    color: var(--cim);
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 30px;
 }
 
 h1 {
-    font-size: clamp(2.4rem, 5vw, 4.5rem);
-    letter-spacing: -.045em;
-    margin-bottom: 24px;
+    font-size: 28px;
 }
 
 h2 {
-    font-size: clamp(1.65rem, 3vw, 2.25rem);
-    letter-spacing: -.025em;
-    margin-bottom: 20px;
+    font-size: 26px;
 }
 
 h3 {
-    font-size: 1.25rem;
-    margin-bottom: 12px;
+    line-height: 1.3;
+    color: var(--color-text);
+    font-size: 18px;
+    margin-bottom: 15px;
 }
 
 p+p {
@@ -69,27 +71,28 @@ a:focus-visible {
 }
 
 .kontener {
-    width: min(1200px, calc(100% - 48px));
+    width: 100%;
+    max-width: 1600px;
+    padding-inline: 20px;
     margin-inline: auto;
 }
 
 .szekcio {
-    padding-block: 72px;
+    padding-block: 40px;
 }
 
 .felirat {
-    color: var(--color-secondary);
-    font-size: .78rem;
-    font-weight: bold;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-    margin-bottom: 16px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
 }
 
 .bevezeto {
-    font-size: 1.1rem;
-    color: var(--color-text-muted);
-    max-width: 620px;
+    font-size: 16px;
+    color: var(--color-text);
+    max-width: 700px;
+    margin-inline: auto;
 }
 
 .ugras {
@@ -131,17 +134,22 @@ a:focus-visible {
 
 .bemutatkozas {
     display: grid;
-    grid-template-columns: 1.3fr 1fr;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 64px;
-    padding-block: 72px;
+    gap: 25px;
+    padding-block: 40px;
+}
+
+.bemutatkozas-szoveg {
+    text-align: center;
+    padding: 20px;
 }
 
 .logo-kartya {
-    background: var(--color-soft-green);
-    border: 1px solid var(--color-border);
-    border-radius: 12px;
-    padding: 40px 28px 28px;
+    background: var(--color-surface);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 8%);
+    padding: 30px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -160,9 +168,10 @@ a:focus-visible {
 
 .gombok {
     display: flex;
-    gap: 14px;
+    justify-content: center;
+    gap: 15px;
     flex-wrap: wrap;
-    margin-top: 30px;
+    margin-top: 25px;
 }
 
 .gomb {
@@ -182,29 +191,26 @@ a:focus-visible {
 
 .gomb:hover {
     background: var(--color-accent-hover);
-    transform: translateY(-2px);
 }
 
 .gomb-masodlagos {
-    color: var(--color-primary);
-    background: transparent;
-    border-color: var(--color-border);
+    color: white;
+    background: var(--color-accent);
+    border-color: var(--color-accent);
 }
 
 .gomb-masodlagos:hover {
-    background: var(--color-soft-green);
+    background: var(--color-accent-hover);
 }
 
 .szekcio-fejlec {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 24px;
-    margin-bottom: 28px;
+    text-align: center;
+    margin-bottom: 30px;
 }
 
 .szekcio-fejlec h2 {
-    margin-bottom: 0;
+    margin-bottom: 20px;
+    font-size: 28px;
 }
 
 .szoveges-link {
@@ -225,10 +231,11 @@ a:focus-visible {
 }
 
 .kartya {
-    padding: 28px;
+    padding: 20px;
     background: var(--color-surface);
     border-radius: 10px;
     box-shadow: 0 4px 10px rgb(0 0 0 / 8%);
+    text-align: center;
 }
 
 .kartya p {
@@ -239,7 +246,6 @@ a:focus-visible {
     display: flex;
     flex-direction: column;
     text-decoration: none;
-    border: 1px solid var(--color-border);
     transition: transform .2s, box-shadow .2s;
 }
 
@@ -250,24 +256,21 @@ a:focus-visible {
 
 .kartya-fej {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     gap: 12px;
-    margin-bottom: 32px;
+    margin-bottom: 20px;
 }
 
 .sorszam {
-    font-size: 1.8rem;
+    font-size: 18px;
     font-weight: bold;
     color: var(--color-secondary);
 }
 
 .cimke {
-    font-size: .75rem;
+    font-size: 14px;
     color: var(--color-text-muted);
-    background: var(--color-soft-green);
-    padding: 5px 10px;
-    border-radius: 5px;
 }
 
 .kartya-link {
@@ -281,14 +284,15 @@ a:focus-visible {
 
 .zold-sav {
     background: var(--color-soft-green);
-    padding-block: 56px;
+    padding-block: 30px;
+    margin-block: 40px;
 }
 
 .ket-oszlop {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 72px;
+    gap: 25px;
 }
 
 .ket-oszlop .szoveges-link {
@@ -300,7 +304,11 @@ a:focus-visible {
 }
 
 .lepes {
-    padding: 4px 16px 4px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 8%);
+    text-align: center;
 }
 
 .lepes-szam {
@@ -322,14 +330,14 @@ a:focus-visible {
 
 .zaras {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    gap: 28px;
-    padding: 36px;
-    margin-bottom: 72px;
-    background: white;
-    border: 1px solid var(--color-border);
-    border-radius: 10px;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px 20px;
+    margin-block: 40px;
+    background: var(--color-soft-green);
+    text-align: center;
 }
 
 .zaras h2 {
@@ -341,9 +349,9 @@ a:focus-visible {
 }
 
 .lablec {
-    background: var(--color-primary);
+    background: #2e5a27;
     color: var(--color-text-light);
-    padding-block: 32px;
+    padding-block: 30px;
 }
 
 .lablec-belso {
@@ -390,7 +398,7 @@ a:focus-visible {
 
 .oldal-fejlec {
     text-align: center;
-    padding-block: 64px 48px;
+    padding-block: 40px;
 }
 
 .oldal-fejlec .bevezeto {
@@ -399,10 +407,15 @@ a:focus-visible {
 
 .tortenet {
     display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: 64px;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
     align-items: center;
-    padding-bottom: 72px;
+    padding-bottom: 40px;
+}
+
+.tortenet-szoveg {
+    text-align: center;
+    padding: 20px;
 }
 
 .tortenet-szoveg .szoveges-link {
@@ -448,31 +461,18 @@ a:focus-visible {
         gap: 32px;
     }
 
-    .racs {
-        gap: 18px;
-    }
-
     .kartya {
         padding: 22px;
     }
+}
 
-    .kartya-fej {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 8px;
-    }
-
-    .zaras {
-        align-items: flex-start;
-        flex-direction: column;
+@media (max-width: 768px) {
+    .racs {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 680px) {
-    .kontener {
-        width: calc(100% - 32px);
-    }
-
     .menu {
         gap: 4px;
         padding: 12px 8px;
@@ -485,8 +485,7 @@ a:focus-visible {
 
     .bemutatkozas,
     .tortenet,
-    .ket-oszlop,
-    .racs {
+    .ket-oszlop {
         grid-template-columns: 1fr;
     }
 
@@ -504,12 +503,6 @@ a:focus-visible {
 
     .szekcio {
         padding-block: 44px;
-    }
-
-    .szekcio-fejlec {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 16px;
     }
 
     .kartya-fej {
@@ -541,6 +534,12 @@ a:focus-visible {
     }
 }
 
+@media (max-width: 480px) {
+    .racs {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
 
     *,
@@ -549,4 +548,17 @@ a:focus-visible {
         animation: none !important;
         transition: none !important;
     }
+}
+
+@keyframes attunes {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+body {
+    animation: attunes 0.5s ease-in-out;
 }
