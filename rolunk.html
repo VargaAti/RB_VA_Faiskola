@@ -1,11 +1,121 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description"
+        content="Ismerje meg a Kiskunsági Faiskola szemléletét: természetközeliség, gondoskodás és a kertészkedés öröme.">
+    <title>Kiskunsági Faiskola – Rólunk</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="icon" href="Kepek/Logo.png" type="image/png">
 </head>
+
 <body>
-    
+    <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
+    <header>
+        <nav class="menu" aria-label="Főmenü">
+            <a href="index.html">Kezdőlap</a>
+            <a href="rolunk.html" class="active" aria-current="page">Rólunk</a>
+            <a href="novenyek.html">Növényeink</a>
+            <a href="promo.html">Promó</a>
+        </nav>
+    </header>
+
+    <main id="tartalom">
+        <section class="oldal-fejlec kontener">
+            <p class="felirat">Ismerjen meg minket</p>
+            <h1>Gyökeret verő értékek.</h1>
+            <p class="bevezeto">Hiszünk abban, hogy egy gondosan kiválasztott növény hosszú évekre az otthon részévé
+                válhat.</p>
+        </section>
+
+        <section class="kontener tortenet" aria-labelledby="tortenet-cim">
+            <div class="logo-kartya">
+                <img src="Kepek/Logo.png" alt="A Kiskunsági Faiskola 1985-ös alapítást jelző emblémája" width="350"
+                    height="321">
+                <p>Kiskunsági Faiskola · Alapítva 1985</p>
+            </div>
+            <div class="tortenet-szoveg">
+                <p class="felirat">Természetközelben</p>
+                <h2 id="tortenet-cim">Együtt növekszünk a kertjével</h2>
+                <p>Varga Attila és Radics Bence vagyunk, a Kiskunsági Faiskola két társa és tulajdonosa. Faiskolánkat
+                    1985-ben alapítottuk, és a növények szeretete azóta is összeköt minket.</p>
+                <p>Számunkra a kert több egyszerű zöldterületnél: a pihenés, az alkotás és a természet megfigyelésének
+                    helye.</p>
+                <p>Célunk, hogy mindenki megtalálja a saját környezetébe illő növényeket. Egy kisebb terasz, egy családi
+                    kert vagy egy gyümölcsös is rengeteg lehetőséget rejt.</p>
+                <p>A gyümölcsfáktól a díszcserjékig, a fűszernövényektől a virágokig sokféle módon tehetjük zöldebbé a
+                    mindennapokat.</p>
+                <a class="szoveges-link" href="novenyek.html">Ismerje meg növényeinket <span
+                        aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="zold-sav">
+            <div class="kontener">
+                <p class="felirat">Ami számunkra fontos</p>
+                <h2>Értékeink a mindennapokban</h2>
+                <div class="racs ertekek">
+                    <article class="kartya"><span class="sorszam">01</span>
+                        <h3>A természet tisztelete</h3>
+                        <p>A növényválasztásnál fontosnak tartjuk a helyi adottságokat. A megfelelő helyre ültetett
+                            növény szebben fejlődhet és könnyebben gondozható.</p>
+                    </article>
+                    <article class="kartya"><span class="sorszam">02</span>
+                        <h3>Gondoskodás</h3>
+                        <p>A kert folyamatos figyelmet kíván. Az ültetés, az öntözés és a gondozás mind hozzájárulnak
+                            ahhoz, hogy a növények egészségesen növekedjenek.</p>
+                    </article>
+                    <article class="kartya"><span class="sorszam">03</span>
+                        <h3>Hosszú távú szemlélet</h3>
+                        <p>Egy elültetett fa a jövőnek is szól. Olyan kertekben gondolkodunk, amelyek nemcsak ma, hanem
+                            évek múlva is örömet adnak.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="szekcio kontener ket-oszlop" aria-labelledby="valasztas-cim">
+            <div>
+                <p class="felirat">Az első lépés a jó választás</p>
+                <h2 id="valasztas-cim">Minden kert más.<br>Minden növény számít.</h2>
+                <p>Választás előtt érdemes megismerni kertünk adottságait. Néhány egyszerű szempont segít megtalálni a
+                    megfelelő növényt.</p>
+            </div>
+            <ul class="szempontok">
+                <li>
+                    <h3>Fény és elhelyezés</h3>
+                    <p>Napos, félárnyékos vagy árnyékos helyre kerül a növény?</p>
+                </li>
+                <li>
+                    <h3>Hely a növekedéshez</h3>
+                    <p>Mekkora lesz kifejlett korában, és elfér-e majd a kertben?</p>
+                </li>
+                <li>
+                    <h3>Gondozási igény</h3>
+                    <p>Milyen talajt, öntözést és rendszeres ápolást igényel?</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="kontener zaras">
+            <div>
+                <p class="felirat">Találja meg a kertjébe illőt</p>
+                <h2>Ismerkedjen meg kínálatunkkal!</h2>
+            </div>
+            <a class="gomb" href="novenyek.html">Növényeink <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+
+    <footer class="lablec">
+        <div class="kontener lablec-belso">
+            <a class="marka" href="index.html"><img src="Kepek/Logo.png" alt="" width="56" height="51"><span>Kiskunsági
+                    Faiskola<small>Gyökeret verő értékek, 1985 óta.</small></span></a>
+            <nav aria-label="Lábléc menü"><a href="index.html">Kezdőlap</a><a href="novenyek.html">Növényeink</a><a
+                    href="promo.html">Promó</a></nav>
+        </div>
+    </footer>
 </body>
+
 </html>

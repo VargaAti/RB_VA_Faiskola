@@ -540,20 +540,11 @@ a:focus-visible {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
-    }
-}
-
 @keyframes attunes {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
