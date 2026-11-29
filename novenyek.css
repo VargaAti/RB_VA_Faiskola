@@ -1,0 +1,260 @@
+:root {
+  /* Zöld árnyalatok */
+  --color-primary: #1B4332;       /* Mély fenyőzöld - fejléc, címsorok */
+  --color-secondary: #2D6A4F;     /* Üde lombzöld - másodlagos elemek, ikonok */
+  --color-soft-green: #E9F5EE;    /* Harmatos zsálya - kiemelt szekciók háttere */
+
+  /* Alap és kiegészítő színek */
+  --color-bg: #FAF8F2;            /* Meleg krém - oldal fő háttere */
+  --color-surface: #FFFFFF;       /* Tiszta fehér - kártyák, űrlap mezők háttere */
+  --color-accent: #9C6644;        /* Tölgyfa barna - CTA gombok, kiemelések */
+  --color-accent-hover: #7F4F24;  /* Sötét dióbarna - gomb hover állapot */
+
+  /* Szövegszínek */
+  --color-text: #1F2922;          /* Sötét mohaszürke - fő szöveg */
+  --color-text-muted: #52665A;    /* Halványabb zöldesszürke - mellékszöveg */
+  --color-text-light: #FAF8F2;    /* Világos szöveg sötétzöld hátteren */
+
+  /* Keretek és árnyékok */
+  --color-border: #D4E2D9;        /* Finom zöldes szegély kártyákhoz, inputokhoz */
+}
+
+:root {
+  --cim: #1f5f73;
+  --szoveg: #222;
+  --hatter: #e8edf0;
+  --csillag: #0a5bb5;
+  --google-csillag: #f4b400;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  color: var(--szoveg);
+  background: #fff;
+}
+
+h2 {
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--cim);
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 28px;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7f4;
+    color: #2c3e2c;
+}
+
+
+.menu {
+    background-color: #2e5a27;
+    padding: 15px 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background-color: #4a8c3f;
+}
+
+
+.kategoriak {
+    max-width: 1600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.kategoriak h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+.racs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px; 
+}
+
+
+.kategoria {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #2c3e2c;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kategoria:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+
+.kep {
+    width: 100%;
+    height: 300px; 
+    overflow: hidden;
+}
+
+.kep img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+
+.kategoria span {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    .racs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .racs {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+
+.velemenyek-szekcio {
+    margin: 60px auto;
+    padding: 30px 0;
+    background-color: var(--color-soft-green); 
+    overflow: hidden; 
+}
+
+.velemenyek-szekcio h2 {
+    margin-bottom: 30px;
+}
+
+.velemeny-kontener {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.velemeny-sav {
+    display: flex;
+    gap: 25px;
+    width: max-content; 
+    animation: mozgas-jobbra 25s linear infinite; 
+}
+
+
+.velemeny-sav:hover {
+    animation-play-state: paused;
+}
+
+
+.velemeny-kartya {
+    width: 320px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.csillagok {
+    color: var(--google-csillag); 
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.velemeny-kartya p {
+    font-size: 14px;
+    color: var(--color-text);
+    line-height: 1.5;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.velemeny-kartya span {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+
+@keyframes mozgas-jobbra {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+.velemeny-kartya p {
+    font-size: 14px;
+    color: var(--color-text);
+    line-height: 1.5;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+.velemeny-alj {
+    display: flex;
+    flex-direction: column;
+    gap: 5px; 
+}
+
+.velemeny-kartya span {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.csillagok {
+    color: var(--google-csillag);
+    font-size: 18px;
+    letter-spacing: 2px;
+}
