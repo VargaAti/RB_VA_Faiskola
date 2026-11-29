@@ -4,19 +4,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Faiskola</title>
+    <meta name="description"
+        content="Kiskunsági Faiskola – gyümölcsfák, dísznövények és egy kis inspiráció a kertjéhez.">
+    <title>Kiskunsági Faiskola – Kezdőlap</title>
     <link rel="stylesheet" href="style_main.css">
+    <link rel="icon" href="Kepek/Logo.png" type="image/png">
 </head>
 
 <body>
+    <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
     <header>
-        <div class="menu">
-            <a href="index.html" class="active">Kezdőlap</a>
+        <nav class="menu" aria-label="Főmenü">
+            <a href="index.html" class="active" aria-current="page">Kezdőlap</a>
             <a href="rolunk.html">Rólunk</a>
             <a href="novenyek.html">Növényeink</a>
             <a href="promo.html">Promó</a>
-        </div>
+        </nav>
     </header>
+
+    <main id="tartalom">
+        <section class="bemutatkozas kontener" aria-labelledby="focim">
+            <div class="bemutatkozas-szoveg">
+                <p class="felirat">Kiskunsági Faiskola · Alapítva 1985</p>
+                <h1 id="focim">Egy szebb kert<br>itt kezdődik.</h1>
+                <p class="bevezeto">Egy árnyat adó fa, egy virágzó kert vagy a saját gyümölcs öröme. Találja meg nálunk
+                    azokat a növényeket, amelyekkel igazán otthonossá válhat a környezete!</p>
+                <div class="gombok">
+                    <a class="gomb" href="novenyek.html">Megnézem a növényeket <span aria-hidden="true">→</span></a>
+                    <a class="gomb gomb-masodlagos" href="rolunk.html">Ismerjen meg minket</a>
+                </div>
+            </div>
+            <div class="logo-kartya">
+                <img src="Kepek/Logo.png" alt="A Kiskunsági Faiskola logója: lombos fa kör alakú keretben" width="350"
+                    height="321">
+                <p>Gyökereink a természethez kötnek.</p>
+            </div>
+        </section>
+
+        <section class="szekcio kontener" aria-labelledby="kinalat-cim">
+            <div class="szekcio-fejlec">
+                <div>
+                    <p class="felirat">Találja meg a kedvencét</p>
+                    <h2 id="kinalat-cim">Zöld ötletek minden kerthez</h2>
+                </div>
+                <a class="szoveges-link" href="novenyek.html">Teljes növénykínálat <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="racs">
+                <a class="kartya kinalat-kartya" href="novenyek.html">
+                    <div class="kartya-fej"><span class="sorszam">01</span><span class="cimke">A kert ízei</span></div>
+                    <h3>Gyümölcsfák</h3>
+                    <p>Teremtsen saját gyümölcsöskertet, és élvezze a frissen szedett termés örömét!</p>
+                    <span class="kartya-link">Felfedezem <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="kartya kinalat-kartya" href="novenyek.html">
+                    <div class="kartya-fej"><span class="sorszam">02</span><span class="cimke">Természetes
+                            harmónia</span></div>
+                    <h3>Díszfák és cserjék</h3>
+                    <p>Színek, formák és kellemes árnyék: adjon karaktert kertjének dísznövényekkel!</p>
+                    <span class="kartya-link">Felfedezem <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="kartya kinalat-kartya" href="novenyek.html">
+                    <div class="kartya-fej"><span class="sorszam">03</span><span class="cimke">Apró zöld örömök</span>
+                    </div>
+                    <h3>Virágok és fűszernövények</h3>
+                    <p>Vigyen életet a teraszra, az ablakpárkányra vagy akár a konyhakertbe!</p>
+                    <span class="kartya-link">Felfedezem <span aria-hidden="true">→</span></span>
+                </a>
+            </div>
+        </section>
+
+        <section class="zold-sav">
+            <div class="kontener ket-oszlop">
+                <div>
+                    <p class="felirat">Több mint egy növény</p>
+                    <h2>A kertészkedés öröme<br>mindenkié.</h2>
+                </div>
+                <div>
+                    <p>Akár most ülteti az első fáját, akár egy meglévő kertet szépít tovább, a jó választás az első
+                        lépés. Érdemes figyelembe venni a hely adottságait, a növény várható méretét és gondozási
+                        igényét.</p>
+                    <a class="szoveges-link" href="rolunk.html">A szemléletünk <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="szekcio kontener" aria-labelledby="lepesek-cim">
+            <p class="felirat">A tervtől az első rügyig</p>
+            <h2 id="lepesek-cim">Három lépés a zöldebb otthonért</h2>
+            <div class="racs lepesek">
+                <article class="lepes"><span class="lepes-szam">1</span>
+                    <h3>Álmodja meg!</h3>
+                    <p>Gyümölcsös, virágágyás vagy egy nyugodt, árnyékos sarok? Gondolja át, milyen kertre vágyik.</p>
+                </article>
+                <article class="lepes"><span class="lepes-szam">2</span>
+                    <h3>Válasszon növényt!</h3>
+                    <p>Nézzen körül kategóriáink között, és keresse meg az elképzeléséhez illő növényeket.</p>
+                </article>
+                <article class="lepes"><span class="lepes-szam">3</span>
+                    <h3>Gondozza szeretettel!</h3>
+                    <p>A megfelelő ültetőhely és a rendszeres gondozás segít, hogy kertje évről évre szebb legyen.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="kontener zaras">
+            <div>
+                <p class="felirat">Legyen helye a természetnek</p>
+                <h2>Melyik növénnyel kezdené?</h2>
+            </div>
+            <a class="gomb" href="novenyek.html">Irány a növényeink <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+
+    <footer class="lablec">
+        <div class="kontener lablec-belso">
+            <a class="marka" href="index.html"><img src="Kepek/Logo.png" alt="" width="56" height="51"><span>Kiskunsági
+                    Faiskola<small>Gyökeret verő értékek, 1985 óta.</small></span></a>
+            <nav aria-label="Lábléc menü"><a href="rolunk.html">Rólunk</a><a href="novenyek.html">Növényeink</a><a
+                    href="promo.html">Promó</a></nav>
+        </div>
+    </footer>
 </body>
 
 </html>
