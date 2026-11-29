@@ -1,13 +1,13 @@
 :root {
-  --color-primary: #1B4332;
-  --color-secondary: #2D6A4F;
-  --color-soft-green: #E9F5EE;
-  --color-surface: #FFFFFF;
-  --color-accent: #9C6644;
-  --color-accent-hover: #7F4F24;
-  --color-text: #1F2922;
-  --color-text-muted: #52665A;
-  --color-border: #D4E2D9;
+    --color-primary: #1B4332;
+    --color-secondary: #2D6A4F;
+    --color-soft-green: #E9F5EE;
+    --color-surface: #FFFFFF;
+    --color-accent: #9C6644;
+    --color-accent-hover: #7F4F24;
+    --color-text: #1F2922;
+    --color-text-muted: #52665A;
+    --color-border: #D4E2D9;
 }
 
 * {
@@ -19,7 +19,8 @@
 body {
     font-family: "Montserrat", Arial, sans-serif;
     color: var(--color-text);
-    background-color: #111111; /* Sötét háttér a videó két oldalára */
+    background-color: #111111;
+    /* Sötét háttér a videó két oldalára */
 }
 
 /* TELJES KÉPERNYŐS VIDEÓ HÁTTÉR (Ráközelítés nélkül) */
@@ -27,10 +28,13 @@ body {
     position: fixed;
     top: 0;
     left: 50%;
-    transform: translateX(-50%); /* Pontosan középre igazítja */
-    width: 130vw;                 /* Itt állítod a szélességet! (pl. 60vw, 80vw, 100vw vagy 900px) */
+    transform: translateX(-50%);
+    /* Pontosan középre igazítja */
+    width: 130vw;
+    /* Itt állítod a szélességet! (pl. 60vw, 80vw, 100vw vagy 900px) */
     height: 100vh;
-    object-fit: fill;            /* Engedi, hogy a megadott szélességre húzza a videót */
+    object-fit: fill;
+    /* Engedi, hogy a megadott szélességre húzza a videót */
     z-index: -2;
 }
 
@@ -225,10 +229,12 @@ body {
     .akcio-racs {
         grid-template-columns: 1fr;
     }
+
     .promo-hero h1 {
         font-size: 28px;
     }
 }
+
 /* === KÖZÉPRE IGAZÍTOTT BOSS.JPG KÉP (DOBOZ NÉLKÜL) === */
 .kozep-kep {
     display: flex;
@@ -238,9 +244,25 @@ body {
 }
 
 .kozep-kep img {
-    max-width: 500px; /* Itt tudod állítani a kép méretét */
+    max-width: 500px;
+    /* Itt tudod állítani a kép méretét */
     width: 100%;
     height: auto;
-    border-radius: 12px; /* Enyhén lekerekített sarkok (ha szögleteset akarsz, töröld ki ezt a sort) */
+    border-radius: 12px;
+    /* Enyhén lekerekített sarkok (ha szögleteset akarsz, töröld ki ezt a sort) */
     display: block;
+}
+
+@keyframes attunes {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+body {
+    animation: attunes 0.5s ease-in-out;
 }
